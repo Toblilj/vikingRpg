@@ -51,8 +51,7 @@ class Program
             Console.WriteLine(line);
         }
            
-            // villageElder.introduceCharacter();
-            // villageElder.describeTown(); //anropar med villageElder för villageelder anropar character classen.
+        
 
            Console.WriteLine($"Du är just nu utanför {villageElder.characterName} hus. ");
 
@@ -61,6 +60,7 @@ class Program
                 Console.WriteLine("Vart vill du gå? ");
                 Console.WriteLine("Träningsfältet");
                 Console.WriteLine("Värdshuset");
+                
                 //övergripande while loop för hela if-else
              while(true){
               
@@ -71,7 +71,7 @@ class Program
         {
             case "träningsfältet":
                     TrainingField trainingField = new TrainingField();
-        
+                    trainingField.TrainingFieldLoop(jomsviking);
             break;
             
               case "värdshuset":
@@ -87,21 +87,13 @@ class Program
             }
 
 
-        // } else if (location == "Värdshuset")
-        // {
-        //     Console.WriteLine("Du har nu gått til värdshuset");
 
-        // } else
-        // {
-        //     Console.WriteLine("felaktigt val, vad vill du göra?");
-        // }
-        //     }
 
 
 
        
            
-        // }
+  
         }
 
 }

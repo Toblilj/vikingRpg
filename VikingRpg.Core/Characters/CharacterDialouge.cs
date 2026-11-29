@@ -23,8 +23,10 @@ public class CharacterDialouge{
     }
 public static readonly CharacterDialogues Rasmus = new()
 {
-  Intro=new(){Lines=new []{ "Hello my name is Rasmus voice of a thousand storms, and i belong to Jomsborg welcome to the world!" , 
-  "and this is the town of Wolin is a big village and it is where the army of Jarl Aaron resides. We are the mighty army of Jomsborg"}}
+  Intro=new(){Lines=new []{ "Hello my name is Rasmus voice of a thousand storms, and i belong to Jomsborg,welcome to the world!" }}
+
+  // annan dialog- prompta o fråga om vart man är lr nåt 
+  //"and this is the town of Wolin is a big village and it is where the army of Jarl Aaron resides. We are the mighty army of Jomsborg"
  };
 //vill jag bygga på dialogerna här för t.e.x ett quest eller liknande så skapar jag en nu istället för intro=new() dvs du ersätter intro med det "facket" du vill ha du skapar nya fack längre ned.
     public static readonly CharacterDialogues Richard = new()
