@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="VikingRpg.App/VikingRpg.App.csproj" />
+  <Project Path="VikingRpg.Core/VikingRpg.Core.csproj" />
+  <Project Path="vikingRpg/vikingRpg.csproj" />
+</Solution>
